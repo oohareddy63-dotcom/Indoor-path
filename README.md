@@ -1,6 +1,8 @@
 # MediPath 3D — Smart Hospital Indoor Navigation
 
-> A full-stack **MERN** application that lets patients and visitors navigate a multi-floor hospital using real-time 3D models, A\* pathfinding, QR code location scanning, and voice-guided directions.
+> A full-stack **MERN** application that lets patients and visitors navigate a multi-floor hospital using real-time 3D models, A\* pathfinding, QR code location scanning, and voice-guided directions. 
+live demo :https://sunny-sable-71b0ad.netlify.app
+
 
 ---
 
