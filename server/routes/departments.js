@@ -9,7 +9,6 @@ router.get("/", async (_req, res) => {
     res.status(500).json({ error: err.message });
   }
 });
-
 // POST create department
 router.post("/", async (req, res) => {
   const { id, name, floor, room, category, color, nodeId, node_id } = req.body;
