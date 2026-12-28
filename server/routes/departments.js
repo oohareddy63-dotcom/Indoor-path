@@ -29,7 +29,6 @@ router.post("/", async (req, res) => {
     res.status(status).json({ error: err.message });
   }
 });
-
 // PUT update department
 router.put("/:id", async (req, res) => {
   try {
