@@ -1,5 +1,6 @@
 const router = require("express").Router();
 const Department = require("../models/Department");
+
 // GET all departments
 router.get("/", async (_req, res) => {
   try {
