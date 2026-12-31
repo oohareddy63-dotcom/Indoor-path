@@ -5,6 +5,8 @@ const departmentSchema = new mongoose.Schema(
     name:     { type: String, required: true, trim: true },
     floor:    { type: Number, required: true, min: 0, max: 10 },
     room:     { type: String, required: true, trim: true },
+
+
     category: { type: String, required: true, default: "Specialty Care" },
     color:    { type: String, required: true, default: "#1769FF" },
     nodeId:   { type: String, required: true, default: "reception" },
